@@ -1,0 +1,6 @@
+{
+  "name": "Nara AI",
+  "description": "Asisten AI Android serba bisa dengan 4 mode persona: Gemini, Dola, ChatGPT, dan Claude.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
